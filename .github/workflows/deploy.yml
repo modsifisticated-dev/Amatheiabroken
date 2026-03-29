@@ -44,4 +44,5 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          target_branch: main  # <--- This line forces deployment to main
+        branch: main           # <--- ensures deployment goes to main
+        folder: public         # <--- Quartz build output folder
